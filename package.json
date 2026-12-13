@@ -1,0 +1,29 @@
+{
+  "name": "llm-token-analyze",
+  "version": "1.0.0",
+  "description": "This is a complete Node.js implementation plan for the LLM Token Analyzer service. The core logic uses the js-tiktoken library to perform accurate token counting consistent with OpenAI's o200k_base encoding, and includes all requested production features and bonus comparison utility",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Hamza-Rafique/llm-token-analyze.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Hamza-Rafique/llm-token-analyze/issues"
+  },
+  "homepage": "https://github.com/Hamza-Rafique/llm-token-analyze#readme",
+  "dependencies": {
+    "express": "^5.3.0",
+    "js-tiktoken": "^1.0.21"
+  },
+  "devDependencies": {
+    "jest": "^30.5.2",
+    "supertest": "^7.3.2"
+  }
+}
